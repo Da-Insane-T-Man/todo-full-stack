@@ -1,8 +1,8 @@
-export interface todos extends TodosData{
+export interface Todos extends TodosData {
   id: number
 }
 
-export interface TodosData{
+export interface TodosData {
   taskDetails: string
   priority: number
   completed: boolean
